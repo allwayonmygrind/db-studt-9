@@ -1,4 +1,3 @@
--- 수업 복습용 예제 — 출처: https://github.com/Yong-jin/db-study-9/blob/main/quiz/quiz25.sql
 ※ 과정에 따라 수행한 전체 쿼리 모아서 제출
 1. 테이블 생성 쿼리
 2. 데이터 저장 쿼리

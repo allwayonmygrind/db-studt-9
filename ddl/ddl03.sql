@@ -1,4 +1,3 @@
--- 수업 복습용 예제 — 출처: https://github.com/Yong-jin/db-study-9/blob/main/ddl/ddl03.sql
 ----------------------------------------------------
 DDL 제약조건  KEY
 

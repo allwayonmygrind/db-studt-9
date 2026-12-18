@@ -1,4 +1,3 @@
--- 수업 복습용 예제 — 출처: https://github.com/Yong-jin/db-study-9/blob/main/quiz/quiz22.sql
 
 emp2 dept2 테이블을 참고하여,
 
